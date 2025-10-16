@@ -6,7 +6,7 @@ function calcSplit(event){
     event.preventDefault();
     let total = parseInt(form["friends-sum"].value);
     let sum = parseInt(form["total-sum"].value);
-    let tips = parseInt(form["tips"].value);
+    let tips = parseInt(form["tips"].value) || 0;
 
     let splittedAmount = (sum + (sum * (tips / 100))) / total;
     totAmount = Math.ceil(splittedAmount);
